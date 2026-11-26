@@ -2,7 +2,7 @@
 
 [![CodeForces Profile](https://cf.leed.at?id=rlatjwls7882)](https://codeforces.com/profile/rlatjwls7882)
 
-### Solved: 451
+### Solved: 455
 
 | No. | Title | Rating | Solutions |
 |:---|:---|:---:|:---:|
@@ -409,6 +409,10 @@
 | [2285A](https://codeforces.com/problemset/problem/2285/A) | Composite Permutation | Unrated | [C++](./2285/A.cpp) |
 | [2285B](https://codeforces.com/problemset/problem/2285/B) | Diverse String | Unrated | [C++](./2285/B.cpp) |
 | [2285C](https://codeforces.com/problemset/problem/2285/C) | Max Substitution | Unrated | [C++](./2285/C.cpp) |
+| [2288A](https://codeforces.com/problemset/problem/2288/A) | Youmu Konpaku and the Duel | Unrated | [C++](./2288/A.cpp) |
+| [2288B1](https://codeforces.com/problemset/problem/2288/B1) | Yukari Yakumo and the Boundary Stones (Easy Version) | Unrated |  |
+| [2288B2](https://codeforces.com/problemset/problem/2288/B2) | Yukari Yakumo and the Boundary Stones (Hard Version) | Unrated |  |
+| [2288C](https://codeforces.com/problemset/problem/2288/C) | Reimu Hakurei and the Youkai | Unrated |  |
 | [103960A](https://codeforces.com/gym/103960/problem/A) | Finding Maximal Non-Trivial Monotones | Unrated |  |
 | [103960E](https://codeforces.com/gym/103960/problem/E) | Eliminating Ballons | Unrated |  |
 | [103960F](https://codeforces.com/gym/103960/problem/F) | Multidimensional Hangman | Unrated |  |
